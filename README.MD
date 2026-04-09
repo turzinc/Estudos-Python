@@ -1,32 +1,25 @@
----
+# 🐍 Estudos de Python - ADS
 
-### 2. Para o repositório de HTML (`HTML-Project`)
-
-```markdown
-# 🌐 Projetos Web - HTML5
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-Repositório dedicado ao meu aprendizado de **Desenvolvimento Web** (Frontend). Aqui organizo exercícios de estruturação de páginas, tabelas, formulários e semântica.
+Este repositório foi criado para armazenar meus códigos, exercícios e projetos desenvolvidos durante o curso de **Análise e Desenvolvimento de Sistemas**. O foco aqui é dominar a lógica de programação e a sintaxe do Python.
 
-## 🛠️ O que estou praticando:
-* **Estruturação:** Uso de tags semânticas para melhor acessibilidade e SEO.
-* **Mídia:** Inserção de imagens, ícones e vídeos.
-* **Tabelas e Formulários:** Criação de estruturas para coleta e exibição de dados.
-* **Navegação:** Links internos, externos e menus.
+## 🚀 O que estou aprendendo:
+* **Fundamentos:** Variáveis, tipos de dados e operadores.
+* **Estruturas Condicionais:** Uso de `if`, `elif` e `else`.
+* **Laços de Repetição:** Utilização de `while` e `for`.
+* **Funções:** Criação de blocos de código reutilizáveis.
+* **Projetos Práticos:** Scripts para automação e resolução de problemas.
 
-## 🎨 Tecnologias e Ferramentas
-* **HTML5**
-* **VS Code** (Extensões: Live Server, Prettier)
-* **Git/GitHub**
+## 💻 Tecnologias e Ferramentas
+* **Linguagem:** Python 3.x
+* **IDE:** Visual Studio Code
+* **Versionamento:** Git & GitHub
 
-## 🚀 Como visualizar os projetos
-Como os arquivos são estáticos, você pode visualizá-los facilmente:
-1. Faça o download ou clone o repositório.
-2. Localize o arquivo `.html` que deseja ver.
-3. Clique com o botão direito e selecione **"Abrir com..."** e escolha seu navegador preferido (Chrome, Edge, Firefox).
-
----
-*Em constante evolução na trilha de Análise e Desenvolvimento de Sistemas.* 🚀
+## ⚙️ Como rodar os projetos
+1. Certifique-se de ter o Python instalado em sua máquina.
+2. Clone este repositório:
+   ```bash
+   git clone [https://github.com/turzinc/Estudos-Python.git](https://github.com/turzinc/Estudos-Python.git)
